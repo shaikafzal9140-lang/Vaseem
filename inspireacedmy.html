@@ -42,7 +42,7 @@ footer{background:#0A1931;color:#fff;text-align:center;padding:25px}
 <p>📍 Mukkerpet, Near Chips Factory, Hindupur, AP</p>
 <h2>Where Ambition<br><span>Meets Excellence.</span></h2>
 <p>Admissions Open for 2026-27 | State & CBSE Syllabus | Grades 1 to 12</p>
-<a class="btn" href="https://wa.me/919999999999?text=Hi%20Inspire%20Academy,%20I%20want%20admission%20details">💬 Chat on WhatsApp</a>
+<a class="btn" href="https://wa.me/918639595942?text=Hi%20Inspire%20Academy,%20I%20want%20admission%20details">💬 Chat on WhatsApp</a>
 <a class="btn btn2" href="#register">Apply Now →</a>
 </div>
 
@@ -64,10 +64,10 @@ footer{background:#0A1931;color:#fff;text-align:center;padding:25px}
 <div class="grid">
 <div class="card"><h4>📚 State Syllabus</h4><p>Classes 1 to 10 - Complete AP State Board with Telugu & English Medium</p></div>
 <div class="card"><h4>🎓 CBSE Syllabus</h4><p>Classes 1 to 12 - NCERT Based, Concept-Focused Learning</p></div>
-<div class="card"><h4>🏆 Intermediate</h4><p>MPC, BiPC, MEC, CEC - With EAMCET & NEET Foundation</p></div>
+<div class="card"><h4>🏆 Intermediate</h4><p>MPC, BiPC, MEC, CEC - With Expert Faculty & Complete Guidance</p></div>
 <div class="card"><h4>🗣️ Spoken English</h4><p>Fluent English Speaking, Grammar & Personality Development</p></div>
-<div class="card"><h4>💻 Computer Courses</h4><p>MS Office, DCA, PGDCA, Tally & Coding for Kids</p></div>
-<div class="card"><h4>🎯 Competitive Exams</h4><p>NEET, JEE, EAMCET, POLYCET & Govt Job Coaching</p></div>
+<div class="card"><h4>🩺 Nursing Course</h4><p>Complete Nursing Coaching - Theory, Practical & Career Guidance</p></div>
+<div class="card"><h4>🎯 Competitive Exams</h4><p>EAMCET, POLYCET & Govt Job Coaching</p></div>
 </div>
 </section>
 
@@ -80,7 +80,6 @@ footer{background:#0A1931;color:#fff;text-align:center;padding:25px}
 <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600">
 <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600">
 </div>
-<p style="text-align:center;margin-top:15px">👉 Apni academy ki photos yaha daal dena, maine jagah bana di hai.</p>
 </section>
 
 <section id="results">
@@ -100,9 +99,11 @@ footer{background:#0A1931;color:#fff;text-align:center;padding:25px}
 <p class="sub">Fill the form - We will call you back within 1 hour</p>
 <form onsubmit="sendWhatsApp(event)">
 <input type="text" id="sname" placeholder="Student Full Name *" required>
+<input type="text" id="pname" placeholder="Parents Name *" required>
 <input type="tel" id="sphone" placeholder="Parent Mobile Number *" required>
-<select id="sclass"><option>Select Class</option><option>Class 1-5</option><option>Class 6-10 State</option><option>Class 6-10 CBSE</option><option>Intermediate</option><option>Other Course</option></select>
-<select id="ssyllabus"><option>Select Syllabus</option><option>State Syllabus</option><option>CBSE Syllabus</option></select>
+<input type="text" id="sclass" placeholder="Class - Eg: 8th, 10th, Inter 1st Year *" required>
+<input type="text" id="sschool" placeholder="School Name *" required>
+<select id="ssyllabus"><option>Select Syllabus</option><option>State Syllabus</option><option>CBSE Syllabus</option><option>Intermediate</option><option>Nursing Course</option><option>Other</option></select>
 <textarea id="smsg" placeholder="Any Message / Enquiry"></textarea>
 <button type="submit">Submit Registration → Send on WhatsApp</button>
 </form>
@@ -121,21 +122,23 @@ footer{background:#0A1931;color:#fff;text-align:center;padding:25px}
 <footer>
 <h2>INSPIRE EDUCATIONAL ACADEMY</h2>
 <p>Mukkerpet, Near Chips Factory, Hindupur, Andhra Pradesh - 515201</p>
-<p>📞 +91 99999 99999 | ✉️ inspirehindupur@gmail.com</p>
+<p>📞 +91 86395 95942 | ✉️ inspirehindupur@gmail.com</p>
 <p style="margin-top:10px;font-size:13px">© 2026 Inspire Educational Academy. All Rights Reserved.</p>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/919999999999">💬</a>
+<a class="whatsapp" href="https://wa.me/918639595942">💬</a>
 
 <script>
 function sendWhatsApp(e){
 e.preventDefault();
 var name=document.getElementById('sname').value;
+var pname=document.getElementById('pname').value;
 var phone=document.getElementById('sphone').value;
 var cls=document.getElementById('sclass').value;
+var school=document.getElementById('sschool').value;
 var syl=document.getElementById('ssyllabus').value;
-var msg="Hi Inspire Academy, New Admission Enquiry%0AName: "+name+"%0APhone: "+phone+"%0AClass: "+cls+"%0ASyllabus: "+syl;
-window.open("https://wa.me/919999999999?text="+msg);
+var msg="Hi Inspire Academy, New Admission Enquiry%0AStudent Name: "+name+"%0AParents Name: "+pname+"%0APhone: "+phone+"%0AClass: "+cls+"%0ASchool: "+school+"%0ASyllabus: "+syl;
+window.open("https://wa.me/918639595942?text="+msg);
 alert("Registration Sent! Hum aapko jaldi call karenge.");
 }
 </script>
